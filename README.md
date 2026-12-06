@@ -1,2 +1,2 @@
 # Resume
-[View / Download My Resume (PDF)](./resume.pdf)
+[View / Download My Resume (PDF)](./Gaurav Singh Rawat - Data Engineer.pdf)
